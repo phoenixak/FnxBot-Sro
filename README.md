@@ -2,7 +2,7 @@
 
 A free Windows bot for Silkroad Online private servers that run vSRO 1.188 files.
 
-**Website, help and changelog: https://fnxbot.phoniex1999402.workers.dev**
+**Website, help and changelog: https://fnxbot.com**
 
 ## Install
 
