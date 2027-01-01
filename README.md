@@ -4,6 +4,22 @@ A free Windows bot for Silkroad Online private servers that run vSRO 1.188 files
 
 **Website, help and changelog: https://fnxbot.com**
 
+## Video
+
+[![Watch the FnxBot video on YouTube](https://fnxbot.com/video.webp)](https://www.youtube.com/watch?v=5Wy0bxbB9kI)
+
+35 minutes about the bot, in Arabic.
+
+## Guides
+
+Every page and button explained, with pictures (PDF):
+[English](https://fnxbot.com/guides/FnxBot-Guide-English.pdf),
+[العربية](https://fnxbot.com/guides/FnxBot-Guide-Arabic.pdf),
+[Türkçe](https://fnxbot.com/guides/FnxBot-Guide-Turkish.pdf),
+[Español](https://fnxbot.com/guides/FnxBot-Guide-Spanish.pdf)
+
+Questions? Ask on [Discord](https://discord.gg/wsgGgmjbRu).
+
 ## Install
 
 1. Download `FnxBot-Sro.zip` from the website.
